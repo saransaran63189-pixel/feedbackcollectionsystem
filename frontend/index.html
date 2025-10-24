@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Feedback Collection System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌟 Feedback Collection System</h1>
+    <p class="subtitle">We value your feedback. Please share your thoughts!</p>
+
+    <div class="form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Feedback" required></textarea>
+
+      <label for="rating">Rate Us:</label>
+      <select id="rating">
+        <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+        <option value="4">⭐⭐⭐⭐ Good</option>
+        <option value="3">⭐⭐⭐ Average</option>
+        <option value="2">⭐⭐ Poor</option>
+        <option value="1">⭐ Very Poor</option>
+      </select>
+
+      <button onclick="submitFeedback()">Submit Feedback</button>
+      <p id="response"></p>
+    </div>
+
+    <hr />
+
+    <div class="feedback-list">
+      <h2>📝 Recent Feedbacks</h2>
+      <div id="feedback-container"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
